@@ -1,0 +1,1 @@
+Detaljnije pročitajte na: https://github.com/oe3re/RE2016_4/blob/master/RE4_izvestaj.pdf
